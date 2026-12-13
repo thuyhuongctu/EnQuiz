@@ -374,6 +374,7 @@
       'footer.doi': 'Trích dẫn (DOI)',
       'footer.policy': 'Bản quyền',
       'footer.privacy': 'Quyền riêng tư',
+      'footer.googlePlay': 'Tải trên Google Play',
       'footer.place': 'Cần Thơ, Việt Nam',
 
       'policy.title': 'Bản quyền & điều kiện sử dụng',
@@ -815,6 +816,7 @@
       'footer.doi': 'Cite (DOI)',
       'footer.policy': 'Copyright',
       'footer.privacy': 'Privacy',
+      'footer.googlePlay': 'Get it on Google Play',
       'footer.place': 'Can Tho, Vietnam',
 
       'policy.title': 'Copyright & terms of use',
