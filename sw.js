@@ -4,7 +4,7 @@
    Đổi CACHE_VERSION mỗi lần phát hành bản mới để trình duyệt
    tải lại toàn bộ tài nguyên thay vì dùng bản đã lưu.
    ========================================================= */
-const CACHE_VERSION = 'enquiz-v141';
+const CACHE_VERSION = 'enquiz-v142';
 
 const SHELL = [
   './',
@@ -34,6 +34,7 @@ const SHELL = [
   './assets/js/lectures.js',
   './assets/js/tour.js',
   './assets/js/app.js',
+  './assets/js/tuyet-roi.js',
   './data/manifest.js',
   './data/lectures.js',
   './data/slides-bai-giang.js',
