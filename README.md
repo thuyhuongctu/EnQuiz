@@ -20,6 +20,7 @@ school email. It runs entirely in the browser, installs to the home screen,
 and keeps working with no network connection.
 
 **▶️ Live app:** <https://enquiz.bizonland.com/>
+**📲 Get the app:** [Google Play](https://play.google.com/store/apps/details?id=io.github.thuyhuongctu.enquiz) · [Microsoft Store](https://apps.microsoft.com/detail/9NDM44N15NPW)
 **📦 Archived on Zenodo:** [10.5281/zenodo.21850735](https://doi.org/10.5281/zenodo.21850735)
 
 ![Do Thuy Huong, PhD Candidate, founder of EnQuiz, teaching an entrepreneurship
