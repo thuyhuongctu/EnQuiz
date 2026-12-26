@@ -375,6 +375,7 @@
       'footer.policy': 'Bản quyền',
       'footer.privacy': 'Quyền riêng tư',
       'footer.googlePlay': 'Tải trên Google Play',
+      'footer.microsoftStore': 'Tải trên Microsoft Store',
       'footer.place': 'Cần Thơ, Việt Nam',
 
       'policy.title': 'Bản quyền & điều kiện sử dụng',
@@ -817,6 +818,7 @@
       'footer.policy': 'Copyright',
       'footer.privacy': 'Privacy',
       'footer.googlePlay': 'Get it on Google Play',
+      'footer.microsoftStore': 'Get it from Microsoft Store',
       'footer.place': 'Can Tho, Vietnam',
 
       'policy.title': 'Copyright & terms of use',
