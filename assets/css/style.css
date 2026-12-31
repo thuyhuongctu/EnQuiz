@@ -2434,14 +2434,14 @@ input[type="number"]:focus, input[type="file"]:focus {
 }
 .author-link:hover { border-color: var(--primary); box-shadow: 0 0 16px var(--glow); }
 
-/* ---------------- Nền chìm: bản đồ Việt Nam ---------------- */
+/* ---------------- Nền chìm: hai nhà sáng lập ở Cần Thơ ----------------
+   Bản đồ Việt Nam vẽ ở assets/js/ban-do-chim.js; vị trí và cỡ dưới đây phải khớp với tệp ấy. */
 #vnmark {
   position: fixed;
-  top: 52%;
-  right: 1.2%;
+  top: 54%;
+  right: 1.5%;
   transform: translateY(-50%);
-  width: min(32vw, 430px);
-  color: var(--primary);
+  width: min(21vw, 300px);
   opacity: .16;
   pointer-events: none;
   z-index: -2;
@@ -2464,18 +2464,8 @@ input[type="number"]:focus, input[type="file"]:focus {
 }
 #globemark img { width: 100%; height: auto; display: block; }
 @media (max-width: 1099px) { #globemark { display: none; } }
-#vnmark .lh-halo { opacity: 0; }
-@media (prefers-reduced-motion: no-preference) {
-  #vnmark .lh-light { animation: lhblink 1.8s ease-in-out infinite; }
-  #vnmark .lh-halo { animation: lhhalo 1.8s ease-in-out infinite; }
-  #vnmark .lh:nth-of-type(2) .lh-light, #vnmark .lh:nth-of-type(2) .lh-halo { animation-delay: .45s; }
-  #vnmark .lh:nth-of-type(3) .lh-light, #vnmark .lh:nth-of-type(3) .lh-halo { animation-delay: .9s; }
-  #vnmark .lh:nth-of-type(4) .lh-light, #vnmark .lh:nth-of-type(4) .lh-halo { animation-delay: 1.35s; }
-}
-@keyframes lhblink { 0%, 100% { opacity: .35; } 50% { opacity: 1; } }
-@keyframes lhhalo { 0%, 100% { opacity: 0; } 50% { opacity: .7; } }
 @media (max-width: 1150px) {
-  #vnmark { right: 50%; top: 58%; transform: translate(50%, -50%); width: min(92vw, 400px); opacity: .1; }
+  #vnmark { right: 50%; transform: translate(50%, -50%); width: min(84vw, 400px); opacity: .1; }
 }
 
 /* ---------------- Công tắc ngôn ngữ VI | EN ---------------- */
